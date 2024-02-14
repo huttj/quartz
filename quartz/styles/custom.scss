@@ -4,13 +4,22 @@
 html { font-size: 115%; } 
 
 article {
+  font-size: 115%;
+
   p {
     margin-bottom: 0.5rem;
   }
   li {
-    margin: 0 0.25rem 0 0.25rem;
+    margin: 0 0.25rem 0.5rem 0.25rem;
   }
   ol, ul {
     margin-top: 0.25rem;
+  }
+}
+
+@media (min-width: 600px) {
+  #explorer-ul {
+    // max-height: calc(50vh);
+    max-height: calc(100vh - 500px);
   }
 }

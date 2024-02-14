@@ -1,0 +1,1 @@
+Would like to train an LLM to convert my stream of consciousness speech into a well-written article.

@@ -13,8 +13,8 @@ export default ((opts?: Options) => {
     return (
       <footer class={`${displayClass ?? ""}`}>
         <hr />
-        <p>
-          Created with <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a>, © {year}
+        <p style={{ textAlign: "center" }}>
+          Joshua Hutt, © {year}
         </p>
         <ul>
           {Object.entries(links).map(([text, link]) => (

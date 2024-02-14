@@ -1,0 +1,37 @@
+- Interactive music and art
+- Making music
+- Videography
+- Open cities
+- New modes of corporate competition and collaboration
+- Self-expression on a wide scale
+- Blurring of audience and artist—wide-scale remixes and appreciation
+- Culture of listening
+- Culture of appreciation and encouragement
+- Calling out envy
+- Fun. What is fun? Feeling grounded in the body.
+- Health and fitness for all.
+- Unplugging and going deeper
+- Expanding the senses
+	- "Super" senses (hearing, sight, etc)
+		- Why can't we have super hearing with a microphone array that separates all sources of sound and lets us seamlessly shift to different sounds via "attention"
+		- Why can't we have super vision glasses with multiple lenses and hyper-stabilization to see many different things and in different directions at once?
+		- Why can't we have a system that catalogs and records everything we see for instant memory and playback?
+	- Novel senses (both HUD and mapped to existing senses — I should have a patch interface where I can map anything to anything)
+		- Magnetic fields
+		- Wind and temperature gradients
+		- Air pressure
+		- Radio waves
+	- Patch table
+		- Should be able to map anything to anything
+			- Sound to sight
+			- Sight to sound
+			- Radio waves to sound
+			- Sound to body pressure/touch
+- Tools to augment human acuity
+	- I should be able to do surgery on a grape in my back yard with mechanical tools (anti-leverage)
+	- Should have super-human strength counterweight tools to easily walk up to and lift a car (or with hydraulics)
+	- Should have super-jump by now
+		- Or at least self-stabilizing stilts with an "up" button
+	- Should have wheelies with a motor inside
+	- Should have a panther car (or any quadruped car)
+	- Should have power suit that makes it easy to jump and climb trees, mountains, etc, srsly. Why is this so hard?
