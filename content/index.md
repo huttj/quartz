@@ -1,42 +1,11 @@
 ---
-title: Hi there!
-draft: false
+title: Joshua's commentary
 ---
-<style>
-img.big {
-	float: left;
-	width: 50%;
-	margin:  0 1rem 0 0;
-}
-img.small {
-	display: none;
-}
+I created this collection to write voraciously and publicly on a variety of topics. Check out the sidebar on the left and explore.
 
+If you find yourself wanting to respond to any of this, please do. I would love to hear from you.
 
-@media (max-width: 800px) {
-	img.big {
-		display: none;
-	}
-	img.small {
-		display: block;
-	}
-}
-</style>
+If you want to see some of my other stuff, you can find some here:
 
-<div>
-
-<img src="Assets/joshua.jpg" class="big" />
-
-I'm Joshua. This is my, uh, "digital garden."
-
-This is just a subset of my musings that I am comfortable sharing online.
-
-Maybe I'll post everything eventually.
-
-Probably not.
-
-You might get a kick out of reading my [[Vision|vision]].
-
-</div>
-
-<img src="Assets/joshua.jpg" class="small" />
+* [My Substack (much more personal stuff)](https://huttj.substack.com/)
+* [My Twitter](https://x.com/workflowsauce)

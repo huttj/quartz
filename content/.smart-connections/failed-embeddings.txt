@@ -1,0 +1,86 @@
+
+Resume.md
+Resume.md#Resume#Additional Skills
+Resume.md#Resume#Education#Independent Study
+Resume.md#Resume#Education#University of Washington – Seattle, WA
+Resume.md#Resume#Joshua Hutt
+Resume.md#Resume#Relevant Experience#Lead Mobile Developer (Contract) at [NexTravel](https://techcrunch.com/2021/01/13/business-trip-platform-travelperk-buys-yc-backed-rival-nextravel)
+Resume.md#Resume#Relevant Experience#Lead Mobile Developer (Contract) for [Grind Log Pro](http://www.grindlogpro.com)
+Resume.md#Resume#Relevant Experience#Lead Software Developer (Contract) at [Wellsaid Labs](https://wellsaidlabs.com)
+Resume.md#Resume#Relevant Experience#Lead Software Engineer at [Lowe’s Innovation Labs](https://www.lowesinnovationlabs.com)
+Resume.md#Resume#Relevant Experience#Principal Engineer (Contract) at [MaxSam Partners (CashMap)](https://cashmapapp.com)
+Resume.md#Resume#Relevant Experience#Senior Development Engineer (Contract) at [MaxSam Partners (TrueBlue)](https://www.trueblue.com/)
+Resume.md#Resume#Relevant Experience#Senior Front-End Developer (Contract)	at [Cadence (formerly SeekPanda)](https://www.cadencetranslate.com)
+Resume.md#Resume#Relevant Experience#Senior Software Developer (Contract) at [Coinstar](https://www.coinstar.com)
+Resume.md#Resume#Relevant Experience#Senior Software Developer (Contract) at [MaxSam Partners (ALG)](https://www.appleleisuregroup.com)
+Resume.md#Resume#Relevant Experience#Senior Software Developer (Contract) at [Uber](https://www.uber.com)
+Resume.md#Resume#Relevant Experience#Senior Software Developer at [Elevāt](https://www.elevat-iot.com)
+Resume.md#Resume#Relevant Experience#Senior Software Developer at [Pushpay](https://pushpay.com)
+Resume.md#Resume#Relevant Experience#Senior Software Developer at [Stackline](https://www.stackline.com)
+Resume.md#Resume#Relevant Experience#Software Development Engineer III at [LivePerson](https://www.liveperson.com)
+Resume.md#Resume#Relevant Experience#Software Development Engineer at Gesto Technologies
+Resume.md#Resume#Relevant Experience#Support Engineer at [Avanade](https://www.avanade.com)
+Resume.md#Resume#Relevant Experience#Tech Consultant at [AWS Professional Services](https://aws.amazon.com/professional-services)
+Resume.md#Resume#Relevant Experience#Web Designer & Business Consultant at [Real Sort](http://realsort.com)
+Resume.md#Resume#Relevant Experience#Workshop Instructor (Contract) at [Galvanize](https://www.galvanize.com)
+Resume.md#Resume#Summary of Qualifications
+Untitled.md
+Vision/Areas of interest.md
+Vision/Areas of interest.md#Advertising & marketing
+Vision/Areas of interest.md#Awakening & self-realization
+Vision/Areas of interest.md#Community
+Vision/Areas of interest.md#Connectivity
+Vision/Areas of interest.md#Content & creativity
+Vision/Areas of interest.md#Education
+Vision/Areas of interest.md#Experimental interfaces
+Vision/Blue sky thinking.md
+Vision/Blue sky thinking.md#Early start
+Vision/Blue sky thinking.md#Making the world better
+Vision/Blue sky thinking.md#Self-organizing super communities
+Vision/Ideas/GPTs all the way down.md
+Vision/Ideas/Ideas.md
+Vision/Ideas/Infinite GPT app.md
+Vision/Ideas/Priority tracker.md
+Vision/Ideas/Public comment tools.md
+Vision/Ideas/Self-organizing super communities.md
+Vision/Ideas/Talk-to-article.md
+Vision/Ideas/The app.md
+Vision/Ideas/Tools for thought.md
+Vision/Ideas/Video Twitter, Video Reddit.md
+Vision/Ideas/Video indexer.md
+Vision/Missions/Build bootstraps for everyone.md
+Vision/Missions/Build bootstraps for everyone.md#Mission
+Vision/Missions/Build bootstraps for everyone.md#Why
+Vision/Missions/Democratize AI.md
+Vision/Missions/Facilitate collaborative competition.md
+Vision/Missions/Facilitate collaborative competition.md#Mission
+Vision/Missions/Facilitate collaborative competition.md#Why
+Vision/Missions/Make communication clearer.md
+Vision/Missions/Make communication clearer.md#Ideas
+Vision/Missions/Make communication clearer.md#Mission
+Vision/Missions/Make communication clearer.md#Why
+Vision/Missions/Make data accessible.md
+Vision/Missions/Make data accessible.md#Mission
+Vision/Missions/Make data accessible.md#Other actors
+Vision/Missions/Make data accessible.md#Why
+Vision/Missions/Make education "free".md
+Vision/Missions/Make education "free".md#Categories
+Vision/Missions/Make education "free".md#Mission
+Vision/Missions/Make education "free".md#Related reading
+Vision/Missions/Make education "free".md#Research questions
+Vision/Missions/Make education "free".md#Why
+Vision/Missions/Make education "free".md#Why#Context
+Vision/Missions/Make education "free".md#Why#Cross-subject connections
+Vision/Missions/Make education "free".md#Why#Production and output.
+Vision/Missions/Make education "free".md#Why#Self-pacing
+Vision/Missions/Make thinking 3D.md
+Vision/Missions/Make thinking 3D.md#Mission
+Vision/Missions/Make thinking 3D.md#Why
+Vision/Missions/Missions.md
+Vision/Missions/Scale deep connection.md
+Vision/My purpose.md
+Vision/My purpose.md#Background — why care?
+Vision/My purpose.md#Our never-ending goal
+Vision/My purpose.md#Thinking out loud
+Vision/Passions.md
+Vision/Vision.md
